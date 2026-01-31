@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FreshCart Clone - Grocery Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hover-lift { transition: all 0.25s ease; }
+    .hover-lift:hover { transform: translateY(-6px); box-shadow: 0 15px 25px rgba(0,0,0,0.1); }
+    img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Top Notification Bar -->
+  <div class="bg-emerald-700 text-white text-sm py-2">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+      <p>Super Value Deals - Save more with coupons <a href="#" class="underline font-medium">Shop Now</a></p>
+      <p>Free Shipping - orders over $100</p>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <div class="flex items-center gap-6">
+          <a href="#" class="text-2xl lg:text-3xl font-bold text-emerald-600">FreshCart</a>
+          <button class="hidden md:flex bg-emerald-600 text-white px-4 py-2 rounded-md items-center gap-2 text-sm font-medium hover:bg-emerald-700">
+            ☰ All Departments
+          </button>
+        </div>
+
+        <div class="hidden lg:flex flex-1 max-w-2xl mx-8">
+          <div class="relative w-full">
+            <input type="text" placeholder="Search for products..." class="w-full pl-5 pr-12 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent">
+            <button class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-emerald-600">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-5 lg:gap-8">
+          <a href="#" class="relative text-gray-700 hover:text-emerald-600">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">5</span>
+          </a>
+          <a href="#" class="text-gray-700 hover:text-emerald-600">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </a>
+          <a href="#" class="relative text-gray-700 hover:text-emerald-600">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            <span class="absolute -top-1 -right-1 bg-emerald-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="bg-gradient-to-r from-emerald-50 to-emerald-100 py-12 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block bg-yellow-400 text-yellow-900 px-4 py-1 rounded-full text-sm font-medium mb-4">Free Shipping - orders over $100</span>
+          <h1 class="text-4xl lg:text-5xl font-bold leading-tight text-gray-900">
+            Free Shipping on<br>orders over <span class="text-emerald-600">$100</span>
+          </h1>
+          <p class="mt-6 text-lg text-gray-700 max-w-xl">
+            Free Shipping to First-Time Customers Only, After promotions and discounts are applied.
+          </p>
+          <button class="mt-8 bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-lg font-medium text-lg transition">
+            Shop Now →
+          </button>
+        </div>
+        <div class="hidden lg:block">
+          <img src="https://thumbs.dreamstime.com/b/description-close-up-shot-shopping-basket-filled-variety-fresh-fruits-vegetables-packaged-goods-clean-white-366135551.jpg" alt="Fresh vegetables and fruits in basket" class="rounded-xl shadow-xl">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Featured Categories</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+        <div class="text-center hover-lift bg-white p-4 rounded-lg shadow-sm">
+          <img src="https://thumbs.dreamstime.com/b/vibrant-illustration-features-supermarket-basket-overflowing-assortment-fresh-colorful-fruits-vegetables-273726135.jpg" 
+     alt="Fruits and Vegetables basket" 
+     class="w-full h-48 object-cover rounded-t-lg">
+          <p class="mt-3 font-medium text-sm">Fruits & Vegetables</p>
+        </div>
+        <div class="text-center hover-lift bg-white p-4 rounded-lg shadow-sm">
+          <img src="https://thumbs.dreamstime.com/b/shopping-basket-vegetables-bread-fruits-23919202.jpg" alt="Fresh bread and fruits" class="mx-auto h-28 object-contain">
+          <p class="mt-3 font-medium text-sm">Bakery & Biscuits</p>
+        </div>
+        <!-- Add 4 more similar blocks if needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banners -->
+  <section class="py-12 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+      <div class="relative rounded-xl overflow-hidden shadow-lg hover-lift">
+        <img src="https://thumbs.dreamstime.com/b/full-shopping-cart-supermarket-store-fresh-vegetables-hands-close-up-47969902.jpg" alt="Fresh vegetables shopping" class="w-full h-80 object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8 text-white">
+          <h3 class="text-3xl font-bold">Fruits & Vegetables</h3>
+          <p class="text-lg mt-2">Get Up to 30% Off</p>
+          <button class="mt-4 bg-emerald-600 hover:bg-emerald-700 px-6 py-3 rounded-lg font-medium">Shop Now</button>
+        </div>
+      </div>
+      <div class="relative rounded-xl overflow-hidden shadow-lg hover-lift">
+        <img src="https://images.unsplash.com/photo-1752245067634-86d3b9ea7a4b?fm=jpg&w=800" alt="Freshly baked buns" class="w-full h-80 object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8 text-white">
+          <h3 class="text-3xl font-bold">Freshly Baked Buns</h3>
+          <p class="text-lg mt-2">Get Up to 25% Off</p>
+          <button class="mt-4 bg-emerald-600 hover:bg-emerald-700 px-6 py-3 rounded-lg font-medium">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Products -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Popular Products</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+        <!-- Product 1 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden hover-lift">
+          <div class="relative pt-4 px-4">
+            <img src="https://m.media-amazon.com/images/I/51lY8f65tnL.jpg" alt="Haldiram's Bhujia Sev" class="w-full h-48 object-contain">
+            <span class="absolute top-6 left-6 bg-red-500 text-white text-xs px-3 py-1 rounded-full">Sale</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-emerald-600">Snack & Munchies</p>
+            <h3 class="font-semibold text-sm mt-1 line-clamp-2">Haldiram's Sev Bhujia</h3>
+            <div class="flex items-center gap-1 mt-2 text-yellow-500 text-sm">
+              ★★★★☆ <span class="text-gray-500 text-xs">(149)</span>
+            </div>
+            <div class="mt-3 flex items-center gap-3">
+              <span class="text-xl font-bold">$18</span>
+              <span class="text-gray-500 line-through text-sm">$24</span>
+            </div>
+            <button class="mt-4 w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 rounded-lg text-sm font-medium transition">+ Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden hover-lift">
+          <div class="relative pt-4 px-4">
+            <img src="https://m.media-amazon.com/images/I/71rd86inkFL._AC_UF894,1000_QL80_.jpg" alt="NutriChoice Digestive Biscuits" class="w-full h-48 object-contain">
+            <span class="absolute top-6 left-6 bg-green-500 text-white text-xs px-3 py-1 rounded-full">14%</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-emerald-600">Bakery & Biscuits</p>
+            <h3 class="font-semibold text-sm mt-1 line-clamp-2">NutriChoice Digestive</h3>
+            <div class="flex items-center gap-1 mt-2 text-yellow-500 text-sm">
+              ★★★★☆ <span class="text-gray-500 text-xs">(25)</span>
+            </div>
+            <div class="mt-3 font-bold text-xl">$24</div>
+            <button class="mt-4 w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 rounded-lg text-sm font-medium transition">+ Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden hover-lift">
+          <div class="relative pt-4 px-4">
+            <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/ed32d73c-3eed-48f8-aa0e-d14edf3bb889.__CR0,0,970,600_PT0_SX970_V1___.png" alt="Cadbury 5 Star" class="w-full h-48 object-contain">
+            <span class="absolute top-6 left-6 bg-purple-500 text-white text-xs px-3 py-1 rounded-full">Hot</span>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-emerald-600">Bakery & Biscuits</p>
+            <h3 class="font-semibold text-sm mt-1 line-clamp-2">Cadbury 5 Star Chocolate</h3>
+            <div class="flex items-center gap-1 mt-2 text-yellow-500 text-sm">
+              ★★★★★ <span class="text-gray-500 text-xs">(469)</span>
+            </div>
+            <div class="mt-3 flex items-center gap-3">
+              <span class="text-xl font-bold">$32</span>
+              <span class="text-gray-500 line-through text-sm">$35</span>
+            </div>
+            <button class="mt-4 w-full bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 rounded-lg text-sm font-medium transition">+ Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Add 2–7 more cards here by copying the block above and changing image / text -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (simple version) -->
+  <footer class="bg-gray-900 text-gray-300 py-12 mt-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-sm">© 2025 FreshCart Clone </p>
+      <p class="text-xs mt-2 text-gray-500">Made with HTML + Tailwind CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>
